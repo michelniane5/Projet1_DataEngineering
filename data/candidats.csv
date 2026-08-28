@@ -1,0 +1,7 @@
+id_candidat,nom,prenom,parti,bureau_vote_principal,region,couleur_affichage
+C1,Diagne,Moussa,Alliance pour le Renouveau Citoyen (ARC),DAK-01,Dakar,#2563eb
+C2,Sarr,Fatou,Union pour le Progrès Partagé (UPP),THI-01,Thiès,#dc2626
+C3,Diouf,Cheikh,Mouvement National pour l'Émergence (MNE),KAO-01,Kaolack,#16a34a
+C4,Ndiaye,Aïssatou,Convergence Citoyenne pour le Sénégal (CCS),SAI-01,Saint-Louis,#d97706
+C5,Sow,Ibrahima,Rassemblement pour une Nouvelle Espérance (RNE),ZIG-01,Ziguinchor,#7c3aed
+C6,Diallo,Mariama,Parti de l'Unité et du Travail (PUT),KOL-01,Kolda,#0891b2

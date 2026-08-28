@@ -1,0 +1,3214 @@
+{
+  "genere_le": "2026-08-28T15:48:28.314935",
+  "candidats": {
+    "C1": {
+      "id_candidat": "C1",
+      "nom": "Diagne",
+      "prenom": "Moussa",
+      "parti": "Alliance pour le Renouveau Citoyen (ARC)",
+      "bureau_vote_principal": "DAK-01",
+      "region": "Dakar",
+      "couleur_affichage": "#2563eb"
+    },
+    "C2": {
+      "id_candidat": "C2",
+      "nom": "Sarr",
+      "prenom": "Fatou",
+      "parti": "Union pour le Progrès Partagé (UPP)",
+      "bureau_vote_principal": "THI-01",
+      "region": "Thiès",
+      "couleur_affichage": "#dc2626"
+    },
+    "C3": {
+      "id_candidat": "C3",
+      "nom": "Diouf",
+      "prenom": "Cheikh",
+      "parti": "Mouvement National pour l'Émergence (MNE)",
+      "bureau_vote_principal": "KAO-01",
+      "region": "Kaolack",
+      "couleur_affichage": "#16a34a"
+    },
+    "C4": {
+      "id_candidat": "C4",
+      "nom": "Ndiaye",
+      "prenom": "Aïssatou",
+      "parti": "Convergence Citoyenne pour le Sénégal (CCS)",
+      "bureau_vote_principal": "SAI-01",
+      "region": "Saint-Louis",
+      "couleur_affichage": "#d97706"
+    },
+    "C5": {
+      "id_candidat": "C5",
+      "nom": "Sow",
+      "prenom": "Ibrahima",
+      "parti": "Rassemblement pour une Nouvelle Espérance (RNE)",
+      "bureau_vote_principal": "ZIG-01",
+      "region": "Ziguinchor",
+      "couleur_affichage": "#7c3aed"
+    },
+    "C6": {
+      "id_candidat": "C6",
+      "nom": "Diallo",
+      "prenom": "Mariama",
+      "parti": "Parti de l'Unité et du Travail (PUT)",
+      "bureau_vote_principal": "KOL-01",
+      "region": "Kolda",
+      "couleur_affichage": "#0891b2"
+    }
+  },
+  "classement_global": [
+    {
+      "id_candidat": "C1",
+      "voix": 769,
+      "pourcentage": 21.75
+    },
+    {
+      "id_candidat": "C2",
+      "voix": 677,
+      "pourcentage": 19.15
+    },
+    {
+      "id_candidat": "C3",
+      "voix": 674,
+      "pourcentage": 19.06
+    },
+    {
+      "id_candidat": "C4",
+      "voix": 538,
+      "pourcentage": 15.21
+    },
+    {
+      "id_candidat": "C5",
+      "voix": 505,
+      "pourcentage": 14.28
+    },
+    {
+      "id_candidat": "C6",
+      "voix": 373,
+      "pourcentage": 10.55
+    }
+  ],
+  "classement_par_pays": {
+    "France": [
+      {
+        "id_candidat": "C3",
+        "voix": 20,
+        "pourcentage": 21.51
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 18,
+        "pourcentage": 19.35
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 16,
+        "pourcentage": 17.2
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 16,
+        "pourcentage": 17.2
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 14,
+        "pourcentage": 15.05
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 9,
+        "pourcentage": 9.68
+      }
+    ],
+    "Gambie": [
+      {
+        "id_candidat": "C1",
+        "voix": 24,
+        "pourcentage": 26.37
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 20,
+        "pourcentage": 21.98
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 20,
+        "pourcentage": 21.98
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 10,
+        "pourcentage": 10.99
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 9,
+        "pourcentage": 9.89
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 8,
+        "pourcentage": 8.79
+      }
+    ],
+    "Italie": [
+      {
+        "id_candidat": "C1",
+        "voix": 21,
+        "pourcentage": 21.65
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 21,
+        "pourcentage": 21.65
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 18,
+        "pourcentage": 18.56
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 16,
+        "pourcentage": 16.49
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 13,
+        "pourcentage": 13.4
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 8,
+        "pourcentage": 8.25
+      }
+    ],
+    "Sénégal": [
+      {
+        "id_candidat": "C1",
+        "voix": 685,
+        "pourcentage": 21.73
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 602,
+        "pourcentage": 19.09
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 595,
+        "pourcentage": 18.87
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 489,
+        "pourcentage": 15.51
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 447,
+        "pourcentage": 14.18
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 335,
+        "pourcentage": 10.62
+      }
+    ],
+    "États-Unis": [
+      {
+        "id_candidat": "C1",
+        "voix": 23,
+        "pourcentage": 22.55
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 23,
+        "pourcentage": 22.55
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 19,
+        "pourcentage": 18.63
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 16,
+        "pourcentage": 15.69
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 14,
+        "pourcentage": 13.73
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 7,
+        "pourcentage": 6.86
+      }
+    ]
+  },
+  "classement_par_region": {
+    "Dakar": [
+      {
+        "id_candidat": "C1",
+        "voix": 50,
+        "pourcentage": 23.36
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 50,
+        "pourcentage": 23.36
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 45,
+        "pourcentage": 21.03
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 31,
+        "pourcentage": 14.49
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 22,
+        "pourcentage": 10.28
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 16,
+        "pourcentage": 7.48
+      }
+    ],
+    "Diaspora": [
+      {
+        "id_candidat": "C1",
+        "voix": 84,
+        "pourcentage": 21.93
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 82,
+        "pourcentage": 21.41
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 72,
+        "pourcentage": 18.8
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 58,
+        "pourcentage": 15.14
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 49,
+        "pourcentage": 12.79
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 38,
+        "pourcentage": 9.92
+      }
+    ],
+    "Diourbel": [
+      {
+        "id_candidat": "C3",
+        "voix": 46,
+        "pourcentage": 21.8
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 43,
+        "pourcentage": 20.38
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 34,
+        "pourcentage": 16.11
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 31,
+        "pourcentage": 14.69
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 31,
+        "pourcentage": 14.69
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 26,
+        "pourcentage": 12.32
+      }
+    ],
+    "Fatick": [
+      {
+        "id_candidat": "C2",
+        "voix": 48,
+        "pourcentage": 20.78
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 46,
+        "pourcentage": 19.91
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 46,
+        "pourcentage": 19.91
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 41,
+        "pourcentage": 17.75
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 28,
+        "pourcentage": 12.12
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 22,
+        "pourcentage": 9.52
+      }
+    ],
+    "Kaffrine": [
+      {
+        "id_candidat": "C2",
+        "voix": 48,
+        "pourcentage": 21.92
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 47,
+        "pourcentage": 21.46
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 39,
+        "pourcentage": 17.81
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 34,
+        "pourcentage": 15.53
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 33,
+        "pourcentage": 15.07
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 18,
+        "pourcentage": 8.22
+      }
+    ],
+    "Kaolack": [
+      {
+        "id_candidat": "C1",
+        "voix": 67,
+        "pourcentage": 28.39
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 40,
+        "pourcentage": 16.95
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 35,
+        "pourcentage": 14.83
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 34,
+        "pourcentage": 14.41
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 32,
+        "pourcentage": 13.56
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 28,
+        "pourcentage": 11.86
+      }
+    ],
+    "Kolda": [
+      {
+        "id_candidat": "C1",
+        "voix": 59,
+        "pourcentage": 25.32
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 41,
+        "pourcentage": 17.6
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 41,
+        "pourcentage": 17.6
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 40,
+        "pourcentage": 17.17
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 28,
+        "pourcentage": 12.02
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 24,
+        "pourcentage": 10.3
+      }
+    ],
+    "Kédougou": [
+      {
+        "id_candidat": "C2",
+        "voix": 48,
+        "pourcentage": 19.51
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 46,
+        "pourcentage": 18.7
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 44,
+        "pourcentage": 17.89
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 40,
+        "pourcentage": 16.26
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 34,
+        "pourcentage": 13.82
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 34,
+        "pourcentage": 13.82
+      }
+    ],
+    "Louga": [
+      {
+        "id_candidat": "C1",
+        "voix": 52,
+        "pourcentage": 23.53
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 46,
+        "pourcentage": 20.81
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 35,
+        "pourcentage": 15.84
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 34,
+        "pourcentage": 15.38
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 29,
+        "pourcentage": 13.12
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 25,
+        "pourcentage": 11.31
+      }
+    ],
+    "Matam": [
+      {
+        "id_candidat": "C1",
+        "voix": 50,
+        "pourcentage": 22.22
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 46,
+        "pourcentage": 20.44
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 45,
+        "pourcentage": 20.0
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 34,
+        "pourcentage": 15.11
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 32,
+        "pourcentage": 14.22
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 18,
+        "pourcentage": 8.0
+      }
+    ],
+    "Saint-Louis": [
+      {
+        "id_candidat": "C1",
+        "voix": 60,
+        "pourcentage": 26.09
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 43,
+        "pourcentage": 18.7
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 42,
+        "pourcentage": 18.26
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 39,
+        "pourcentage": 16.96
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 25,
+        "pourcentage": 10.87
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 21,
+        "pourcentage": 9.13
+      }
+    ],
+    "Sédhiou": [
+      {
+        "id_candidat": "C1",
+        "voix": 51,
+        "pourcentage": 21.25
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 43,
+        "pourcentage": 17.92
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 42,
+        "pourcentage": 17.5
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 40,
+        "pourcentage": 16.67
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 40,
+        "pourcentage": 16.67
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 24,
+        "pourcentage": 10.0
+      }
+    ],
+    "Tambacounda": [
+      {
+        "id_candidat": "C2",
+        "voix": 50,
+        "pourcentage": 21.74
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 42,
+        "pourcentage": 18.26
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 41,
+        "pourcentage": 17.83
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 40,
+        "pourcentage": 17.39
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 32,
+        "pourcentage": 13.91
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 25,
+        "pourcentage": 10.87
+      }
+    ],
+    "Thiès": [
+      {
+        "id_candidat": "C1",
+        "voix": 46,
+        "pourcentage": 22.12
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 43,
+        "pourcentage": 20.67
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 43,
+        "pourcentage": 20.67
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 26,
+        "pourcentage": 12.5
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 25,
+        "pourcentage": 12.02
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 25,
+        "pourcentage": 12.02
+      }
+    ],
+    "Ziguinchor": [
+      {
+        "id_candidat": "C2",
+        "voix": 46,
+        "pourcentage": 22.01
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 45,
+        "pourcentage": 21.53
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 37,
+        "pourcentage": 17.7
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 31,
+        "pourcentage": 14.83
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 25,
+        "pourcentage": 11.96
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 25,
+        "pourcentage": 11.96
+      }
+    ]
+  },
+  "classement_par_bureau": {
+    "DAK-01": [
+      {
+        "id_candidat": "C1",
+        "voix": 15,
+        "pourcentage": 31.91
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 21.28
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 8,
+        "pourcentage": 17.02
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 7,
+        "pourcentage": 14.89
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 6,
+        "pourcentage": 12.77
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 1,
+        "pourcentage": 2.13
+      }
+    ],
+    "DAK-02": [
+      {
+        "id_candidat": "C2",
+        "voix": 15,
+        "pourcentage": 29.41
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 11,
+        "pourcentage": 21.57
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 8,
+        "pourcentage": 15.69
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 7,
+        "pourcentage": 13.73
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 6,
+        "pourcentage": 11.76
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 4,
+        "pourcentage": 7.84
+      }
+    ],
+    "DAK-03": [
+      {
+        "id_candidat": "C2",
+        "voix": 16,
+        "pourcentage": 25.4
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 14,
+        "pourcentage": 22.22
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 14,
+        "pourcentage": 22.22
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 15.87
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 5,
+        "pourcentage": 7.94
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 4,
+        "pourcentage": 6.35
+      }
+    ],
+    "DAK-04": [
+      {
+        "id_candidat": "C3",
+        "voix": 14,
+        "pourcentage": 26.42
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 13,
+        "pourcentage": 24.53
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 12,
+        "pourcentage": 22.64
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 5,
+        "pourcentage": 9.43
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 5,
+        "pourcentage": 9.43
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 4,
+        "pourcentage": 7.55
+      }
+    ],
+    "DIO-01": [
+      {
+        "id_candidat": "C4",
+        "voix": 13,
+        "pourcentage": 23.64
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 10,
+        "pourcentage": 18.18
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 9,
+        "pourcentage": 16.36
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 9,
+        "pourcentage": 16.36
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 8,
+        "pourcentage": 14.55
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 6,
+        "pourcentage": 10.91
+      }
+    ],
+    "DIO-02": [
+      {
+        "id_candidat": "C3",
+        "voix": 15,
+        "pourcentage": 31.25
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 10,
+        "pourcentage": 20.83
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 8,
+        "pourcentage": 16.67
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 6,
+        "pourcentage": 12.5
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 6,
+        "pourcentage": 12.5
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 3,
+        "pourcentage": 6.25
+      }
+    ],
+    "DIO-03": [
+      {
+        "id_candidat": "C3",
+        "voix": 15,
+        "pourcentage": 26.79
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 12,
+        "pourcentage": 21.43
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 10,
+        "pourcentage": 17.86
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 7,
+        "pourcentage": 12.5
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 6,
+        "pourcentage": 10.71
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 6,
+        "pourcentage": 10.71
+      }
+    ],
+    "DIO-04": [
+      {
+        "id_candidat": "C5",
+        "voix": 17,
+        "pourcentage": 32.69
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 8,
+        "pourcentage": 15.38
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 8,
+        "pourcentage": 15.38
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 7,
+        "pourcentage": 13.46
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 7,
+        "pourcentage": 13.46
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 5,
+        "pourcentage": 9.62
+      }
+    ],
+    "FAT-01": [
+      {
+        "id_candidat": "C3",
+        "voix": 19,
+        "pourcentage": 30.65
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 15,
+        "pourcentage": 24.19
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 10,
+        "pourcentage": 16.13
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 8,
+        "pourcentage": 12.9
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 6,
+        "pourcentage": 9.68
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 4,
+        "pourcentage": 6.45
+      }
+    ],
+    "FAT-02": [
+      {
+        "id_candidat": "C4",
+        "voix": 17,
+        "pourcentage": 23.61
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 15,
+        "pourcentage": 20.83
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 15,
+        "pourcentage": 20.83
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 11,
+        "pourcentage": 15.28
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 9,
+        "pourcentage": 12.5
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 5,
+        "pourcentage": 6.94
+      }
+    ],
+    "FAT-03": [
+      {
+        "id_candidat": "C1",
+        "voix": 15,
+        "pourcentage": 28.85
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 11,
+        "pourcentage": 21.15
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 10,
+        "pourcentage": 19.23
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 6,
+        "pourcentage": 11.54
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 5,
+        "pourcentage": 9.62
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 5,
+        "pourcentage": 9.62
+      }
+    ],
+    "FAT-04": [
+      {
+        "id_candidat": "C2",
+        "voix": 11,
+        "pourcentage": 24.44
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 9,
+        "pourcentage": 20.0
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 8,
+        "pourcentage": 17.78
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 7,
+        "pourcentage": 15.56
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 6,
+        "pourcentage": 13.33
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 4,
+        "pourcentage": 8.89
+      }
+    ],
+    "FRA-01": [
+      {
+        "id_candidat": "C5",
+        "voix": 12,
+        "pourcentage": 28.57
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 23.81
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 9,
+        "pourcentage": 21.43
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 6,
+        "pourcentage": 14.29
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 3,
+        "pourcentage": 7.14
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 2,
+        "pourcentage": 4.76
+      }
+    ],
+    "FRA-02": [
+      {
+        "id_candidat": "C1",
+        "voix": 14,
+        "pourcentage": 27.45
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 19.61
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 9,
+        "pourcentage": 17.65
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 8,
+        "pourcentage": 15.69
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 6,
+        "pourcentage": 11.76
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 4,
+        "pourcentage": 7.84
+      }
+    ],
+    "GAM-01": [
+      {
+        "id_candidat": "C3",
+        "voix": 11,
+        "pourcentage": 26.83
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 9,
+        "pourcentage": 21.95
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 9,
+        "pourcentage": 21.95
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 5,
+        "pourcentage": 12.2
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 4,
+        "pourcentage": 9.76
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 3,
+        "pourcentage": 7.32
+      }
+    ],
+    "GAM-02": [
+      {
+        "id_candidat": "C1",
+        "voix": 15,
+        "pourcentage": 30.0
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 11,
+        "pourcentage": 22.0
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 9,
+        "pourcentage": 18.0
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 5,
+        "pourcentage": 10.0
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 5,
+        "pourcentage": 10.0
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 5,
+        "pourcentage": 10.0
+      }
+    ],
+    "ITA-01": [
+      {
+        "id_candidat": "C2",
+        "voix": 10,
+        "pourcentage": 21.28
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 21.28
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 9,
+        "pourcentage": 19.15
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 7,
+        "pourcentage": 14.89
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 7,
+        "pourcentage": 14.89
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 4,
+        "pourcentage": 8.51
+      }
+    ],
+    "ITA-02": [
+      {
+        "id_candidat": "C1",
+        "voix": 12,
+        "pourcentage": 24.0
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 11,
+        "pourcentage": 22.0
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 9,
+        "pourcentage": 18.0
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 8,
+        "pourcentage": 16.0
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 6,
+        "pourcentage": 12.0
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 4,
+        "pourcentage": 8.0
+      }
+    ],
+    "KAF-01": [
+      {
+        "id_candidat": "C3",
+        "voix": 13,
+        "pourcentage": 23.64
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 11,
+        "pourcentage": 20.0
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 9,
+        "pourcentage": 16.36
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 8,
+        "pourcentage": 14.55
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 8,
+        "pourcentage": 14.55
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 6,
+        "pourcentage": 10.91
+      }
+    ],
+    "KAF-02": [
+      {
+        "id_candidat": "C2",
+        "voix": 14,
+        "pourcentage": 27.45
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 11,
+        "pourcentage": 21.57
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 9,
+        "pourcentage": 17.65
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 8,
+        "pourcentage": 15.69
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 5,
+        "pourcentage": 9.8
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 4,
+        "pourcentage": 7.84
+      }
+    ],
+    "KAF-03": [
+      {
+        "id_candidat": "C2",
+        "voix": 13,
+        "pourcentage": 26.0
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 12,
+        "pourcentage": 24.0
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 10,
+        "pourcentage": 20.0
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 6,
+        "pourcentage": 12.0
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 5,
+        "pourcentage": 10.0
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 4,
+        "pourcentage": 8.0
+      }
+    ],
+    "KAF-04": [
+      {
+        "id_candidat": "C1",
+        "voix": 17,
+        "pourcentage": 26.98
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 13,
+        "pourcentage": 20.63
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 13,
+        "pourcentage": 20.63
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 9,
+        "pourcentage": 14.29
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 7,
+        "pourcentage": 11.11
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 4,
+        "pourcentage": 6.35
+      }
+    ],
+    "KAO-01": [
+      {
+        "id_candidat": "C1",
+        "voix": 16,
+        "pourcentage": 25.4
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 12,
+        "pourcentage": 19.05
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 10,
+        "pourcentage": 15.87
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 9,
+        "pourcentage": 14.29
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 9,
+        "pourcentage": 14.29
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 7,
+        "pourcentage": 11.11
+      }
+    ],
+    "KAO-02": [
+      {
+        "id_candidat": "C1",
+        "voix": 16,
+        "pourcentage": 26.67
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 12,
+        "pourcentage": 20.0
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 16.67
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 9,
+        "pourcentage": 15.0
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 7,
+        "pourcentage": 11.67
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 6,
+        "pourcentage": 10.0
+      }
+    ],
+    "KAO-03": [
+      {
+        "id_candidat": "C1",
+        "voix": 12,
+        "pourcentage": 25.0
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 9,
+        "pourcentage": 18.75
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 9,
+        "pourcentage": 18.75
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 8,
+        "pourcentage": 16.67
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 5,
+        "pourcentage": 10.42
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 5,
+        "pourcentage": 10.42
+      }
+    ],
+    "KAO-04": [
+      {
+        "id_candidat": "C1",
+        "voix": 23,
+        "pourcentage": 35.38
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 13,
+        "pourcentage": 20.0
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 11,
+        "pourcentage": 16.92
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 8,
+        "pourcentage": 12.31
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 7,
+        "pourcentage": 10.77
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 3,
+        "pourcentage": 4.62
+      }
+    ],
+    "KOL-01": [
+      {
+        "id_candidat": "C1",
+        "voix": 15,
+        "pourcentage": 23.81
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 14,
+        "pourcentage": 22.22
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 11,
+        "pourcentage": 17.46
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 11,
+        "pourcentage": 17.46
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 8,
+        "pourcentage": 12.7
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 4,
+        "pourcentage": 6.35
+      }
+    ],
+    "KOL-02": [
+      {
+        "id_candidat": "C4",
+        "voix": 16,
+        "pourcentage": 28.07
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 13,
+        "pourcentage": 22.81
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 17.54
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 7,
+        "pourcentage": 12.28
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 7,
+        "pourcentage": 12.28
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 4,
+        "pourcentage": 7.02
+      }
+    ],
+    "KOL-03": [
+      {
+        "id_candidat": "C1",
+        "voix": 19,
+        "pourcentage": 36.54
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 9,
+        "pourcentage": 17.31
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 8,
+        "pourcentage": 15.38
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 7,
+        "pourcentage": 13.46
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 5,
+        "pourcentage": 9.62
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 4,
+        "pourcentage": 7.69
+      }
+    ],
+    "KOL-04": [
+      {
+        "id_candidat": "C3",
+        "voix": 14,
+        "pourcentage": 22.95
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 12,
+        "pourcentage": 19.67
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 11,
+        "pourcentage": 18.03
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 9,
+        "pourcentage": 14.75
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 8,
+        "pourcentage": 13.11
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 7,
+        "pourcentage": 11.48
+      }
+    ],
+    "KÉD-01": [
+      {
+        "id_candidat": "C3",
+        "voix": 17,
+        "pourcentage": 24.29
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 14,
+        "pourcentage": 20.0
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 14,
+        "pourcentage": 20.0
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 13,
+        "pourcentage": 18.57
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 7,
+        "pourcentage": 10.0
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 5,
+        "pourcentage": 7.14
+      }
+    ],
+    "KÉD-02": [
+      {
+        "id_candidat": "C2",
+        "voix": 14,
+        "pourcentage": 25.93
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 12,
+        "pourcentage": 22.22
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 10,
+        "pourcentage": 18.52
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 6,
+        "pourcentage": 11.11
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 6,
+        "pourcentage": 11.11
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 6,
+        "pourcentage": 11.11
+      }
+    ],
+    "KÉD-03": [
+      {
+        "id_candidat": "C2",
+        "voix": 14,
+        "pourcentage": 24.14
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 11,
+        "pourcentage": 18.97
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 17.24
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 9,
+        "pourcentage": 15.52
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 7,
+        "pourcentage": 12.07
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 7,
+        "pourcentage": 12.07
+      }
+    ],
+    "KÉD-04": [
+      {
+        "id_candidat": "C5",
+        "voix": 13,
+        "pourcentage": 20.31
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 12,
+        "pourcentage": 18.75
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 12,
+        "pourcentage": 18.75
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 11,
+        "pourcentage": 17.19
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 10,
+        "pourcentage": 15.62
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 6,
+        "pourcentage": 9.38
+      }
+    ],
+    "LOU-01": [
+      {
+        "id_candidat": "C1",
+        "voix": 13,
+        "pourcentage": 19.7
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 13,
+        "pourcentage": 19.7
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 12,
+        "pourcentage": 18.18
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 11,
+        "pourcentage": 16.67
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 15.15
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 7,
+        "pourcentage": 10.61
+      }
+    ],
+    "LOU-02": [
+      {
+        "id_candidat": "C1",
+        "voix": 14,
+        "pourcentage": 28.57
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 12,
+        "pourcentage": 24.49
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 8,
+        "pourcentage": 16.33
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 7,
+        "pourcentage": 14.29
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 5,
+        "pourcentage": 10.2
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 3,
+        "pourcentage": 6.12
+      }
+    ],
+    "LOU-03": [
+      {
+        "id_candidat": "C1",
+        "voix": 13,
+        "pourcentage": 24.07
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 12,
+        "pourcentage": 22.22
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 10,
+        "pourcentage": 18.52
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 10,
+        "pourcentage": 18.52
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 7,
+        "pourcentage": 12.96
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 2,
+        "pourcentage": 3.7
+      }
+    ],
+    "LOU-04": [
+      {
+        "id_candidat": "C1",
+        "voix": 12,
+        "pourcentage": 23.08
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 12,
+        "pourcentage": 23.08
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 10,
+        "pourcentage": 19.23
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 8,
+        "pourcentage": 15.38
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 7,
+        "pourcentage": 13.46
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 3,
+        "pourcentage": 5.77
+      }
+    ],
+    "MAT-01": [
+      {
+        "id_candidat": "C1",
+        "voix": 13,
+        "pourcentage": 24.53
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 12,
+        "pourcentage": 22.64
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 9,
+        "pourcentage": 16.98
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 8,
+        "pourcentage": 15.09
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 6,
+        "pourcentage": 11.32
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 5,
+        "pourcentage": 9.43
+      }
+    ],
+    "MAT-02": [
+      {
+        "id_candidat": "C1",
+        "voix": 14,
+        "pourcentage": 24.56
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 14,
+        "pourcentage": 24.56
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 13,
+        "pourcentage": 22.81
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 7,
+        "pourcentage": 12.28
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 7,
+        "pourcentage": 12.28
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 2,
+        "pourcentage": 3.51
+      }
+    ],
+    "MAT-03": [
+      {
+        "id_candidat": "C5",
+        "voix": 12,
+        "pourcentage": 20.69
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 11,
+        "pourcentage": 18.97
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 17.24
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 9,
+        "pourcentage": 15.52
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 9,
+        "pourcentage": 15.52
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 7,
+        "pourcentage": 12.07
+      }
+    ],
+    "MAT-04": [
+      {
+        "id_candidat": "C4",
+        "voix": 15,
+        "pourcentage": 26.32
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 12,
+        "pourcentage": 21.05
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 17.54
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 9,
+        "pourcentage": 15.79
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 7,
+        "pourcentage": 12.28
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 4,
+        "pourcentage": 7.02
+      }
+    ],
+    "SAI-01": [
+      {
+        "id_candidat": "C3",
+        "voix": 14,
+        "pourcentage": 25.45
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 10,
+        "pourcentage": 18.18
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 9,
+        "pourcentage": 16.36
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 8,
+        "pourcentage": 14.55
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 8,
+        "pourcentage": 14.55
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 6,
+        "pourcentage": 10.91
+      }
+    ],
+    "SAI-02": [
+      {
+        "id_candidat": "C1",
+        "voix": 21,
+        "pourcentage": 37.5
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 11,
+        "pourcentage": 19.64
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 7,
+        "pourcentage": 12.5
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 7,
+        "pourcentage": 12.5
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 5,
+        "pourcentage": 8.93
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 5,
+        "pourcentage": 8.93
+      }
+    ],
+    "SAI-03": [
+      {
+        "id_candidat": "C1",
+        "voix": 20,
+        "pourcentage": 31.25
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 15,
+        "pourcentage": 23.44
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 11,
+        "pourcentage": 17.19
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 8,
+        "pourcentage": 12.5
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 6,
+        "pourcentage": 9.38
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 4,
+        "pourcentage": 6.25
+      }
+    ],
+    "SAI-04": [
+      {
+        "id_candidat": "C2",
+        "voix": 16,
+        "pourcentage": 29.09
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 11,
+        "pourcentage": 20.0
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 18.18
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 8,
+        "pourcentage": 14.55
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 6,
+        "pourcentage": 10.91
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 4,
+        "pourcentage": 7.27
+      }
+    ],
+    "SÉD-01": [
+      {
+        "id_candidat": "C4",
+        "voix": 13,
+        "pourcentage": 20.31
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 13,
+        "pourcentage": 20.31
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 12,
+        "pourcentage": 18.75
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 11,
+        "pourcentage": 17.19
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 11,
+        "pourcentage": 17.19
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 4,
+        "pourcentage": 6.25
+      }
+    ],
+    "SÉD-02": [
+      {
+        "id_candidat": "C1",
+        "voix": 18,
+        "pourcentage": 26.09
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 15,
+        "pourcentage": 21.74
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 14.49
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 10,
+        "pourcentage": 14.49
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 8,
+        "pourcentage": 11.59
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 8,
+        "pourcentage": 11.59
+      }
+    ],
+    "SÉD-03": [
+      {
+        "id_candidat": "C3",
+        "voix": 14,
+        "pourcentage": 25.0
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 12,
+        "pourcentage": 21.43
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 9,
+        "pourcentage": 16.07
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 9,
+        "pourcentage": 16.07
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 8,
+        "pourcentage": 14.29
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 4,
+        "pourcentage": 7.14
+      }
+    ],
+    "SÉD-04": [
+      {
+        "id_candidat": "C2",
+        "voix": 14,
+        "pourcentage": 27.45
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 9,
+        "pourcentage": 17.65
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 8,
+        "pourcentage": 15.69
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 8,
+        "pourcentage": 15.69
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 8,
+        "pourcentage": 15.69
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 4,
+        "pourcentage": 7.84
+      }
+    ],
+    "TAM-01": [
+      {
+        "id_candidat": "C1",
+        "voix": 12,
+        "pourcentage": 24.0
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 12,
+        "pourcentage": 24.0
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 9,
+        "pourcentage": 18.0
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 8,
+        "pourcentage": 16.0
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 7,
+        "pourcentage": 14.0
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 2,
+        "pourcentage": 4.0
+      }
+    ],
+    "TAM-02": [
+      {
+        "id_candidat": "C4",
+        "voix": 18,
+        "pourcentage": 22.78
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 16,
+        "pourcentage": 20.25
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 12,
+        "pourcentage": 15.19
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 12,
+        "pourcentage": 15.19
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 12,
+        "pourcentage": 15.19
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 9,
+        "pourcentage": 11.39
+      }
+    ],
+    "TAM-03": [
+      {
+        "id_candidat": "C3",
+        "voix": 14,
+        "pourcentage": 24.14
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 13,
+        "pourcentage": 22.41
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 10,
+        "pourcentage": 17.24
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 9,
+        "pourcentage": 15.52
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 6,
+        "pourcentage": 10.34
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 6,
+        "pourcentage": 10.34
+      }
+    ],
+    "TAM-04": [
+      {
+        "id_candidat": "C2",
+        "voix": 12,
+        "pourcentage": 27.91
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 8,
+        "pourcentage": 18.6
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 7,
+        "pourcentage": 16.28
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 7,
+        "pourcentage": 16.28
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 5,
+        "pourcentage": 11.63
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 4,
+        "pourcentage": 9.3
+      }
+    ],
+    "THI-01": [
+      {
+        "id_candidat": "C4",
+        "voix": 9,
+        "pourcentage": 19.57
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 8,
+        "pourcentage": 17.39
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 8,
+        "pourcentage": 17.39
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 8,
+        "pourcentage": 17.39
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 8,
+        "pourcentage": 17.39
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 5,
+        "pourcentage": 10.87
+      }
+    ],
+    "THI-02": [
+      {
+        "id_candidat": "C2",
+        "voix": 15,
+        "pourcentage": 27.27
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 11,
+        "pourcentage": 20.0
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 8,
+        "pourcentage": 14.55
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 7,
+        "pourcentage": 12.73
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 7,
+        "pourcentage": 12.73
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 7,
+        "pourcentage": 12.73
+      }
+    ],
+    "THI-03": [
+      {
+        "id_candidat": "C1",
+        "voix": 15,
+        "pourcentage": 28.3
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 13,
+        "pourcentage": 24.53
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 9,
+        "pourcentage": 16.98
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 7,
+        "pourcentage": 13.21
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 5,
+        "pourcentage": 9.43
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 4,
+        "pourcentage": 7.55
+      }
+    ],
+    "THI-04": [
+      {
+        "id_candidat": "C1",
+        "voix": 16,
+        "pourcentage": 29.63
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 15,
+        "pourcentage": 27.78
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 7,
+        "pourcentage": 12.96
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 6,
+        "pourcentage": 11.11
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 5,
+        "pourcentage": 9.26
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 5,
+        "pourcentage": 9.26
+      }
+    ],
+    "ZIG-01": [
+      {
+        "id_candidat": "C3",
+        "voix": 14,
+        "pourcentage": 25.93
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 11,
+        "pourcentage": 20.37
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 10,
+        "pourcentage": 18.52
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 8,
+        "pourcentage": 14.81
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 8,
+        "pourcentage": 14.81
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 3,
+        "pourcentage": 5.56
+      }
+    ],
+    "ZIG-02": [
+      {
+        "id_candidat": "C2",
+        "voix": 14,
+        "pourcentage": 28.0
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 14,
+        "pourcentage": 28.0
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 8,
+        "pourcentage": 16.0
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 5,
+        "pourcentage": 10.0
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 5,
+        "pourcentage": 10.0
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 4,
+        "pourcentage": 8.0
+      }
+    ],
+    "ZIG-03": [
+      {
+        "id_candidat": "C2",
+        "voix": 16,
+        "pourcentage": 31.37
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 11,
+        "pourcentage": 21.57
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 10,
+        "pourcentage": 19.61
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 7,
+        "pourcentage": 13.73
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 4,
+        "pourcentage": 7.84
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 3,
+        "pourcentage": 5.88
+      }
+    ],
+    "ZIG-04": [
+      {
+        "id_candidat": "C1",
+        "voix": 14,
+        "pourcentage": 25.93
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 11,
+        "pourcentage": 20.37
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 8,
+        "pourcentage": 14.81
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 8,
+        "pourcentage": 14.81
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 7,
+        "pourcentage": 12.96
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 6,
+        "pourcentage": 11.11
+      }
+    ],
+    "ÉTA-01": [
+      {
+        "id_candidat": "C1",
+        "voix": 14,
+        "pourcentage": 28.57
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 10,
+        "pourcentage": 20.41
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 9,
+        "pourcentage": 18.37
+      },
+      {
+        "id_candidat": "C2",
+        "voix": 6,
+        "pourcentage": 12.24
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 6,
+        "pourcentage": 12.24
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 4,
+        "pourcentage": 8.16
+      }
+    ],
+    "ÉTA-02": [
+      {
+        "id_candidat": "C2",
+        "voix": 17,
+        "pourcentage": 32.08
+      },
+      {
+        "id_candidat": "C1",
+        "voix": 9,
+        "pourcentage": 16.98
+      },
+      {
+        "id_candidat": "C4",
+        "voix": 9,
+        "pourcentage": 16.98
+      },
+      {
+        "id_candidat": "C3",
+        "voix": 8,
+        "pourcentage": 15.09
+      },
+      {
+        "id_candidat": "C5",
+        "voix": 7,
+        "pourcentage": 13.21
+      },
+      {
+        "id_candidat": "C6",
+        "voix": 3,
+        "pourcentage": 5.66
+      }
+    ]
+  },
+  "participation": {
+    "par_bureau": {
+      "DAK-01": {
+        "votants": 47,
+        "inscrits": 72,
+        "taux_participation_pct": 65.28
+      },
+      "DAK-02": {
+        "votants": 51,
+        "inscrits": 80,
+        "taux_participation_pct": 63.75
+      },
+      "DAK-03": {
+        "votants": 63,
+        "inscrits": 87,
+        "taux_participation_pct": 72.41
+      },
+      "DAK-04": {
+        "votants": 53,
+        "inscrits": 76,
+        "taux_participation_pct": 69.74
+      },
+      "DIO-01": {
+        "votants": 55,
+        "inscrits": 81,
+        "taux_participation_pct": 67.9
+      },
+      "DIO-02": {
+        "votants": 48,
+        "inscrits": 71,
+        "taux_participation_pct": 67.61
+      },
+      "DIO-03": {
+        "votants": 56,
+        "inscrits": 78,
+        "taux_participation_pct": 71.79
+      },
+      "DIO-04": {
+        "votants": 52,
+        "inscrits": 74,
+        "taux_participation_pct": 70.27
+      },
+      "FAT-01": {
+        "votants": 62,
+        "inscrits": 88,
+        "taux_participation_pct": 70.45
+      },
+      "FAT-02": {
+        "votants": 72,
+        "inscrits": 101,
+        "taux_participation_pct": 71.29
+      },
+      "FAT-03": {
+        "votants": 52,
+        "inscrits": 88,
+        "taux_participation_pct": 59.09
+      },
+      "FAT-04": {
+        "votants": 45,
+        "inscrits": 66,
+        "taux_participation_pct": 68.18
+      },
+      "FRA-01": {
+        "votants": 42,
+        "inscrits": 68,
+        "taux_participation_pct": 61.76
+      },
+      "FRA-02": {
+        "votants": 51,
+        "inscrits": 77,
+        "taux_participation_pct": 66.23
+      },
+      "GAM-01": {
+        "votants": 41,
+        "inscrits": 59,
+        "taux_participation_pct": 69.49
+      },
+      "GAM-02": {
+        "votants": 50,
+        "inscrits": 75,
+        "taux_participation_pct": 66.67
+      },
+      "ITA-01": {
+        "votants": 47,
+        "inscrits": 66,
+        "taux_participation_pct": 71.21
+      },
+      "ITA-02": {
+        "votants": 50,
+        "inscrits": 73,
+        "taux_participation_pct": 68.49
+      },
+      "KAF-01": {
+        "votants": 55,
+        "inscrits": 81,
+        "taux_participation_pct": 67.9
+      },
+      "KAF-02": {
+        "votants": 51,
+        "inscrits": 81,
+        "taux_participation_pct": 62.96
+      },
+      "KAF-03": {
+        "votants": 50,
+        "inscrits": 85,
+        "taux_participation_pct": 58.82
+      },
+      "KAF-04": {
+        "votants": 63,
+        "inscrits": 91,
+        "taux_participation_pct": 69.23
+      },
+      "KAO-01": {
+        "votants": 63,
+        "inscrits": 94,
+        "taux_participation_pct": 67.02
+      },
+      "KAO-02": {
+        "votants": 60,
+        "inscrits": 80,
+        "taux_participation_pct": 75.0
+      },
+      "KAO-03": {
+        "votants": 48,
+        "inscrits": 68,
+        "taux_participation_pct": 70.59
+      },
+      "KAO-04": {
+        "votants": 65,
+        "inscrits": 88,
+        "taux_participation_pct": 73.86
+      },
+      "KOL-01": {
+        "votants": 63,
+        "inscrits": 96,
+        "taux_participation_pct": 65.62
+      },
+      "KOL-02": {
+        "votants": 57,
+        "inscrits": 88,
+        "taux_participation_pct": 64.77
+      },
+      "KOL-03": {
+        "votants": 52,
+        "inscrits": 82,
+        "taux_participation_pct": 63.41
+      },
+      "KOL-04": {
+        "votants": 61,
+        "inscrits": 88,
+        "taux_participation_pct": 69.32
+      },
+      "KÉD-01": {
+        "votants": 70,
+        "inscrits": 95,
+        "taux_participation_pct": 73.68
+      },
+      "KÉD-02": {
+        "votants": 54,
+        "inscrits": 85,
+        "taux_participation_pct": 63.53
+      },
+      "KÉD-03": {
+        "votants": 58,
+        "inscrits": 95,
+        "taux_participation_pct": 61.05
+      },
+      "KÉD-04": {
+        "votants": 64,
+        "inscrits": 94,
+        "taux_participation_pct": 68.09
+      },
+      "LOU-01": {
+        "votants": 66,
+        "inscrits": 86,
+        "taux_participation_pct": 76.74
+      },
+      "LOU-02": {
+        "votants": 49,
+        "inscrits": 78,
+        "taux_participation_pct": 62.82
+      },
+      "LOU-03": {
+        "votants": 54,
+        "inscrits": 82,
+        "taux_participation_pct": 65.85
+      },
+      "LOU-04": {
+        "votants": 52,
+        "inscrits": 83,
+        "taux_participation_pct": 62.65
+      },
+      "MAT-01": {
+        "votants": 53,
+        "inscrits": 72,
+        "taux_participation_pct": 73.61
+      },
+      "MAT-02": {
+        "votants": 57,
+        "inscrits": 88,
+        "taux_participation_pct": 64.77
+      },
+      "MAT-03": {
+        "votants": 58,
+        "inscrits": 83,
+        "taux_participation_pct": 69.88
+      },
+      "MAT-04": {
+        "votants": 57,
+        "inscrits": 81,
+        "taux_participation_pct": 70.37
+      },
+      "SAI-01": {
+        "votants": 55,
+        "inscrits": 79,
+        "taux_participation_pct": 69.62
+      },
+      "SAI-02": {
+        "votants": 56,
+        "inscrits": 78,
+        "taux_participation_pct": 71.79
+      },
+      "SAI-03": {
+        "votants": 64,
+        "inscrits": 92,
+        "taux_participation_pct": 69.57
+      },
+      "SAI-04": {
+        "votants": 55,
+        "inscrits": 82,
+        "taux_participation_pct": 67.07
+      },
+      "SÉD-01": {
+        "votants": 64,
+        "inscrits": 80,
+        "taux_participation_pct": 80.0
+      },
+      "SÉD-02": {
+        "votants": 69,
+        "inscrits": 93,
+        "taux_participation_pct": 74.19
+      },
+      "SÉD-03": {
+        "votants": 56,
+        "inscrits": 76,
+        "taux_participation_pct": 73.68
+      },
+      "SÉD-04": {
+        "votants": 51,
+        "inscrits": 83,
+        "taux_participation_pct": 61.45
+      },
+      "TAM-01": {
+        "votants": 50,
+        "inscrits": 74,
+        "taux_participation_pct": 67.57
+      },
+      "TAM-02": {
+        "votants": 79,
+        "inscrits": 106,
+        "taux_participation_pct": 74.53
+      },
+      "TAM-03": {
+        "votants": 58,
+        "inscrits": 91,
+        "taux_participation_pct": 63.74
+      },
+      "TAM-04": {
+        "votants": 43,
+        "inscrits": 73,
+        "taux_participation_pct": 58.9
+      },
+      "THI-01": {
+        "votants": 46,
+        "inscrits": 79,
+        "taux_participation_pct": 58.23
+      },
+      "THI-02": {
+        "votants": 55,
+        "inscrits": 81,
+        "taux_participation_pct": 67.9
+      },
+      "THI-03": {
+        "votants": 53,
+        "inscrits": 75,
+        "taux_participation_pct": 70.67
+      },
+      "THI-04": {
+        "votants": 54,
+        "inscrits": 76,
+        "taux_participation_pct": 71.05
+      },
+      "ZIG-01": {
+        "votants": 54,
+        "inscrits": 89,
+        "taux_participation_pct": 60.67
+      },
+      "ZIG-02": {
+        "votants": 50,
+        "inscrits": 66,
+        "taux_participation_pct": 75.76
+      },
+      "ZIG-03": {
+        "votants": 51,
+        "inscrits": 84,
+        "taux_participation_pct": 60.71
+      },
+      "ZIG-04": {
+        "votants": 54,
+        "inscrits": 75,
+        "taux_participation_pct": 72.0
+      },
+      "ÉTA-01": {
+        "votants": 49,
+        "inscrits": 68,
+        "taux_participation_pct": 72.06
+      },
+      "ÉTA-02": {
+        "votants": 53,
+        "inscrits": 76,
+        "taux_participation_pct": 69.74
+      }
+    },
+    "par_region": {
+      "Dakar": {
+        "votants": 214,
+        "inscrits": 315,
+        "taux_participation_pct": 67.94
+      },
+      "Diaspora": {
+        "votants": 383,
+        "inscrits": 562,
+        "taux_participation_pct": 68.15
+      },
+      "Diourbel": {
+        "votants": 211,
+        "inscrits": 304,
+        "taux_participation_pct": 69.41
+      },
+      "Fatick": {
+        "votants": 231,
+        "inscrits": 343,
+        "taux_participation_pct": 67.35
+      },
+      "Kaffrine": {
+        "votants": 219,
+        "inscrits": 338,
+        "taux_participation_pct": 64.79
+      },
+      "Kaolack": {
+        "votants": 236,
+        "inscrits": 330,
+        "taux_participation_pct": 71.52
+      },
+      "Kolda": {
+        "votants": 233,
+        "inscrits": 354,
+        "taux_participation_pct": 65.82
+      },
+      "Kédougou": {
+        "votants": 246,
+        "inscrits": 369,
+        "taux_participation_pct": 66.67
+      },
+      "Louga": {
+        "votants": 221,
+        "inscrits": 329,
+        "taux_participation_pct": 67.17
+      },
+      "Matam": {
+        "votants": 225,
+        "inscrits": 324,
+        "taux_participation_pct": 69.44
+      },
+      "Saint-Louis": {
+        "votants": 230,
+        "inscrits": 331,
+        "taux_participation_pct": 69.49
+      },
+      "Sédhiou": {
+        "votants": 240,
+        "inscrits": 332,
+        "taux_participation_pct": 72.29
+      },
+      "Tambacounda": {
+        "votants": 230,
+        "inscrits": 344,
+        "taux_participation_pct": 66.86
+      },
+      "Thiès": {
+        "votants": 208,
+        "inscrits": 311,
+        "taux_participation_pct": 66.88
+      },
+      "Ziguinchor": {
+        "votants": 209,
+        "inscrits": 314,
+        "taux_participation_pct": 66.56
+      }
+    },
+    "par_pays": {
+      "France": {
+        "votants": 93,
+        "inscrits": 145,
+        "taux_participation_pct": 64.14
+      },
+      "Gambie": {
+        "votants": 91,
+        "inscrits": 134,
+        "taux_participation_pct": 67.91
+      },
+      "Italie": {
+        "votants": 97,
+        "inscrits": 139,
+        "taux_participation_pct": 69.78
+      },
+      "Sénégal": {
+        "votants": 3153,
+        "inscrits": 4638,
+        "taux_participation_pct": 67.98
+      },
+      "États-Unis": {
+        "votants": 102,
+        "inscrits": 144,
+        "taux_participation_pct": 70.83
+      }
+    }
+  },
+  "anomalies": []
+}
